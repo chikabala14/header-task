@@ -1,0 +1,44 @@
+
+.header-wrapper{
+  width: 100%;
+  height: 90px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo{
+    width: 70px;
+     margin-left: 25px;
+}
+.text-holder{
+  width: 500px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+   margin-right: 25px;
+
+}
+.text-holder button{
+  background: #ffb703;
+  border-radius: 20px;
+  color: #838191;
+  border: none;
+  width: 150px;
+  height: 40px;
+}
+.text-holder a{
+color: #838191;
+text-decoration: none;
+}
+.text-holder button:hover{
+  background: blueviolet;
+  transform: scale(1.1);
+  color: #ffffff;
+}
+.text-holder a:hover{
+  color:#ffb703 ;
+}
+marquee{
+  background: #f5f0e1;
+}
