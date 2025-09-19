@@ -5,18 +5,18 @@ const header = () =>{
            <>
             <header className="header-wrapper">
             <img src= {Logo} className="logo"/>
+            <div className="main">
               <div className="text-holder">
                 <a href="">Home</a>
                 <a href="">About</a>
                 <a href="">Contact</a>
                 <a href="">Gallery</a>
-           
-            <button>Join the Waitlist!</button>
+                </div>
+           <div className="bnt1">
+            <button className="bnt">Join the Waitlist!</button></div>
             </div>
-        
-            </header>
-            <marquee behavior="" direction="left">Registration for The Curve Africa Academy cohort 6.0 is now closed! Join the wait list for Cohort 7!</marquee>
-              </>
-    )
+       </header>
+      </>
+    )  
 }
-export default  header
+export default header 
